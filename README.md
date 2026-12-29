@@ -1,5 +1,9 @@
 # trade
 
+## Known Limits & Assumptions
+
+Backtests assume transaction costs/slippage and walk-forward splits; performance is regime-sensitive. For research & portfolio demonstration only — not financial advice.
+
 ## ML trading system
 
 This repository now includes a production-style baseline pipeline in `/tmp/workspace/Rijwan94/trade/src/trade_ml` for:
